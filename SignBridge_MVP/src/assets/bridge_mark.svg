@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Bridge mark" clip-path="url(#clip0_0_126)">
+<path id="Vector" d="M30 0H14C6.26801 0 0 6.26801 0 14V30C0 37.732 6.26801 44 14 44H30C37.732 44 44 37.732 44 30V14C44 6.26801 37.732 0 30 0Z" fill="#17665E"/>
+<path id="Vector_2" d="M11 28V23M11 23V17C11 15.1435 11.7375 13.363 13.0503 12.0503C14.363 10.7375 16.1435 10 18 10C19.44 10 20.8343 10.4437 22 11.2554M11 23H19M22 11.2554C22.3372 11.4902 22.6552 11.7557 22.9497 12.0503C24.2625 13.363 25 15.1435 25 17V23M22 11.2554C21.6628 11.4902 21.3448 11.7557 21.0503 12.0503C19.7375 13.363 19 15.1435 19 17V23M22 11.2554C23.1657 10.4437 24.56 10 26 10C27.8565 10 29.637 10.7375 30.9497 12.0503C32.2625 13.363 33 15.1435 33 17V23M25 23V28M25 23H19M25 23H33M19 28V23M33 23V28" stroke-width="3" stroke-linecap="round" stroke="white"/>
+</g>
+<defs>
+<clipPath id="clip0_0_126">
+<rect width="44" height="44" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "SignBridge",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/SignBridge_MVP/main.py",
+            "cwd": "${workspaceFolder}/SignBridge_MVP",
+            "python": "${workspaceFolder}/SignBridge_MVP/.venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+Vosk speech recognition models
+
+The unmodified small Kazakh and Russian models are distributed by Alpha Cephei
+under Apache License 2.0. The license is included in Apache-2.0.txt. The README
+inside each model directory contains its authors' acknowledgements and scores.
+
+https://alphacephei.com/vosk/models
+https://alphacephei.com/vosk/models/vosk-model-small-kz-0.42.zip
+https://alphacephei.com/vosk/models/vosk-model-small-ru-0.22.zip
+
+Kazakh neural speech synthesis
+
+The unmodified kk_KZ-iseke-x_low ONNX model and its configuration are from the
+rhasspy/piper-voices collection by Michael Hansen and contributors, identified
+as MIT-licensed in the repository metadata. The
+original model card is included as Piper-MODEL_CARD.txt. Training speech was
+provided by the Institute of Smart Systems and Artificial Intelligence (ISSAI)
+Kazakh_TTS project, licensed CC BY 4.0. The voice is used for local playback.
+The seven gesture prompts in prompts/ were synthesized with this same voice.
+
+https://huggingface.co/rhasspy/piper-voices/tree/main/kk/kk_KZ/iseke/x_low
+https://github.com/IS2AI/Kazakh_TTS
+https://creativecommons.org/licenses/by/4.0/
